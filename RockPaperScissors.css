@@ -1,0 +1,51 @@
+body {
+    background-color:rgb(25, 25, 25);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif; 
+    letter-spacing: 0.9px;
+}
+
+.body-grid {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+.all-images {
+    height: 50px;   
+}
+
+.button-1 {
+    height: 120px;
+    width: 120px;
+    border-radius: 60px;
+    background: transparent;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+.result{
+    font-size: 18px;
+}
+
+.reset-score,
+.auto-play {
+    height: 40px;
+    width: 100px;
+    margin-right: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+
+.auto-play:hover {
+    background-color: green;
+    color: white;
+}
+
+.reset-score:hover {
+    background-color: red;
+    color: white;
+}
